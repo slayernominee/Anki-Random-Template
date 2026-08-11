@@ -1,5 +1,7 @@
 # Anki-Random-Template
 
+**Migrated to: [git.catq.de/me/Anki-Template](https://git.catq.de/me/Anki-Template)**
+
 _A vibe-coded anki template that allows random values_
 
 ![](.showcase/a.webp)
